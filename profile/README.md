@@ -2,7 +2,7 @@
 
 [![Discord]](https://discord.gg/noid)
 
-[**skowt.cc**][skowt.cc] is a comprehensive game asset database that's community-driven and free for everyone.
+[**skowt.cc**][skowt.cc] is a community-driven free reference database of game art, icons and 3D models you can view and pose. Formerly wanderer.moe.
 
 Created and maintained by [dromzeh], with help from [enscribe] & [populated]
 

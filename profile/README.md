@@ -4,7 +4,7 @@
 
 [**skowt.cc**][skowt.cc] is a community-driven free reference database of game art, icons and 3D models you can view and pose. Formerly wanderer.moe.
 
-Created and maintained by [dromzeh], with help from [enscribe] & [populated]
+Created and maintained by [dromzeh].
 
 ---
 
@@ -17,5 +17,3 @@ Our [Monorepo][Monorepo] behind everything is source-available, plus various oth
 [Monorepo]: https://github.com/skowtcc/monorepo
 
 [dromzeh]: https://dromzeh.dev/
-[enscribe]: https://enscribe.dev/
-[populated]: https://github.com/populated
